@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Reallysec/.github/main/profile/assets/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/Reallysec/.github/main/profile/assets/logo-light.svg" alt="Reallysec" width="220">
+  </picture>
+</p>
+
 <h1 align="center">Reallysec</h1>
 
 <p align="center">
@@ -6,48 +13,33 @@
 </p>
 
 <p align="center">
-  <a href="https://reallysec.com">Website</a> ·
-  <a href="https://reallysec.com/products">Products</a> ·
-  <a href="https://reallysec.com/docs">Documentation</a> ·
-  <a href="https://reallysec.com/blog">Engineering blog</a> ·
-  <a href="https://reallysec.com/changelog">Release notes</a>
+  <a href="https://reallysec.com"><img src="https://img.shields.io/badge/Website-reallysec.com-0066B3?style=flat-square" alt="Website"></a>
+  <a href="https://reallysec.com/docs"><img src="https://img.shields.io/badge/Docs-documentation-0066B3?style=flat-square" alt="Documentation"></a>
+  <a href="https://reallysec.com/blog"><img src="https://img.shields.io/badge/Blog-engineering-0066B3?style=flat-square" alt="Engineering blog"></a>
+  <a href="https://reallysec.com/changelog"><img src="https://img.shields.io/badge/Releases-changelog-0066B3?style=flat-square" alt="Release notes"></a>
+  <a href="https://x.com/reallysec"><img src="https://img.shields.io/badge/X-@reallysec-24292F?style=flat-square" alt="X"></a>
 </p>
-
----
 
 ## What we do
 
 | Practice | Focus |
 | --- | --- |
-| **Cybersecurity** | Penetration testing, red and blue team exercises, managed security operations and incident response. We test every system as an attacker would, then defend it to a defender's standard. |
-| **Data governance** | Data platforms, governance and permission models, business analytics and reporting. Data is made trustworthy at the source before it reaches a decision. |
-| **AI applications and models** | Domain model training and fine-tuning, LLM applications and agents, full-stack private deployment. |
+| **Cybersecurity** | Penetration testing, red and blue team exercises, managed security operations and incident response. |
+| **Data governance** | Data platforms, governance and permission models, business analytics and reporting. |
+| **AI applications and models** | Domain model training and fine-tuning, LLM applications and agents, private deployment. |
 | **Digital twins** | 3D modelling, real-time data integration and visual operations for industrial sites and campuses. |
 
 ## Products
 
 | Product | What it does |
 | --- | --- |
-| [RST AI Copilot for Splunk](https://reallysec.com/products/splunk-ai-copilot) | An open-source AI assistant inside Splunk. Ask in plain language and get SPL; triage and investigate alerts; generate detection rules. |
-| [RST AI Copilot for Elastic](https://reallysec.com/products/elastic-ai-copilot) | An open-source AI assistant for Elastic. Query logs in natural language, with sensitive fields masked before anything reaches a model. |
-| [RST AI Copilot for QRadar](https://reallysec.com/products/qradar-ai-copilot) | A SIEM assistant for QRadar. Grades alerts in bulk with response guidance, links investigation context, and generates detection rules mapped to ATT&CK. |
-| [RST AI Copilot for Prometheus](https://reallysec.com/products/prometheus-ai-copilot) | A network operations assistant for Prometheus. AI-led investigation, incident reports and capacity forecasting. |
-| [RST AI Copilot for Zabbix](https://reallysec.com/products/zabbix-ai-copilot) | A network operations assistant for Zabbix. Collapses alert storms to a root cause, investigates faults, and generates triggers. |
-| [SignalDesk](https://reallysec.com/products/signaldesk) | An open-source security operations ticketing platform: receives SIEM alerts, triages with AI, and tracks SLA, on-call and escalation through to closure. |
-| [IDMatrix](https://reallysec.com/products/idmatrix) | Identity management for managed hosts: host-based access control, SSH key distribution, certificate issuance, Kerberos single sign-on and Active Directory trust. |
-
-## How we work
+| **RST AI Copilot** for [Splunk](https://reallysec.com/products/splunk-ai-copilot), [Elastic](https://reallysec.com/products/elastic-ai-copilot), [QRadar](https://reallysec.com/products/qradar-ai-copilot) | AI assistants inside your SIEM: ask in plain language, triage and investigate alerts, generate detection rules. |
+| **RST AI Copilot** for [Prometheus](https://reallysec.com/products/prometheus-ai-copilot), [Zabbix](https://reallysec.com/products/zabbix-ai-copilot) | AI assistants for network operations: investigate faults, find the root cause, report on capacity. |
+| [**SignalDesk**](https://reallysec.com/products/signaldesk) | Security operations ticketing: receives SIEM alerts, triages with AI, and tracks SLA, on-call and escalation to closure. |
+| [**IDMatrix**](https://reallysec.com/products/idmatrix) | Identity management for managed hosts: access control, SSH keys, certificates and Kerberos single sign-on. |
 
 > Quality delivery is the only marketing we do.
 
-## Security
-
-To report a vulnerability or a suspected incident, write to **security@reallysec.com**. Please do not open a public issue for security matters.
-
----
-
 <p align="center">
-  <a href="https://reallysec.com/contact">Contact</a> ·
-  <a href="https://x.com/reallysec">X</a> ·
-  <a href="https://github.com/reallysec">GitHub</a>
+  <sub>Security reports: security@reallysec.com · <a href="https://reallysec.com/contact">Contact us</a></sub>
 </p>
