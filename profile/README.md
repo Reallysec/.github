@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <strong>Quality delivery is the only marketing we do.</strong>
+  <strong>Security, data and AI. One team, one connected view.</strong><br>
+  Helping enterprises defend what matters and put trusted data to work.
 </p>
 
 <p align="center">
