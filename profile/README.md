@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>Security, data and AI, on your own ground.</strong>
+  <strong>Quality delivery is the only marketing we do.</strong>
 </p>
 
 <p align="center">
